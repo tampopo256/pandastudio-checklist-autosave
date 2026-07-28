@@ -28,7 +28,7 @@
 このリポジトリをダウンロード（ZIP）または git clone します。
 
 ```Bash
-git clone [https://github.com/](https://github.com/)<your-username>/pandastudio-checklist-autosave.git
+git clone [https://github.com/](https://github.com/tampopo256/pandastudio-checklist-autosave.git)
 ```
 Google Chrome を開き、アドレスバーに chrome://extensions/ を入力して開きます。
 
